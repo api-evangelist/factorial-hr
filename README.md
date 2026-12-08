@@ -103,6 +103,12 @@ Everything profiled for Factorial is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Factorial Hr Webhooks](https://apis.io/asyncapis/factorial-hr/factorial-hr-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -113,13 +119,17 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Factorial Hr Agentic Access](https://apis.io/agentic-access/factorial-hr/factorial-hr-agentic-access/)
+- [Factorial Agentic Access](https://apis.io/agentic-access/factorial-hr/factorial-hr-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
 - [Factorial Employee](https://apis.io/schemas/factorial-hr/factorial-employee/)
+- [Employee](https://apis.io/schemas/factorial-hr/factorial-hr-employee/)
+- [Leave](https://apis.io/schemas/factorial-hr/factorial-hr-leave/)
+- [Meta](https://apis.io/schemas/factorial-hr/factorial-hr-meta/)
+- [Shift](https://apis.io/schemas/factorial-hr/factorial-hr-shift/)
 - [Factorial Webhook Subscription](https://apis.io/schemas/factorial-hr/factorial-webhook-subscription/)
 
 #### JSON-LD (1)
@@ -149,32 +159,43 @@ Postman and Open Collection request collections.
 - [Factorial Core::Employees::V2 API](https://apis.io/collections/factorial-hr/open-factorial-hr-core-employees-v2-api/)
 - [Factorial Core::Employees::V2 Core::Me API](https://apis.io/collections/factorial-hr/open-factorial-hr-core-me-api/)
 
-#### Governance rules (2)
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Factorial Core Employees V2 Api Phrasing Overlay](https://apis.io/overlays/factorial-hr/factorial-hr-core-employees-v2-api-phrasing-overlay/)
+- [Factorial Core Me Api Phrasing Overlay](https://apis.io/overlays/factorial-hr/factorial-hr-core-me-api-phrasing-overlay/)
+- [Factorial Resources Api Phrasing Overlay](https://apis.io/overlays/factorial-hr/factorial-hr-resources-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Factorial — jsonschema rules](https://apis.io/rules/factorial-hr/factorial-hr-jsonschema-spectral-rules/)
+- [Factorial API Rules](https://apis.io/rules/factorial-hr/factorial-hr-rules/)
 - [Factorial — factorial rules](https://apis.io/rules/factorial-hr/factorial-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Factorial Hr Authentication](https://apis.io/security/factorial-hr/factorial-hr-authentication/)
-- [Factorial Hr Domain Security](https://apis.io/security/factorial-hr/factorial-hr-domain-security/)
-- [Factorial Hr Trust Center](https://apis.io/security/factorial-hr/factorial-hr-trust-center/)
-- [Factorial Hr Vulnerability Disclosure](https://apis.io/security/factorial-hr/factorial-hr-vulnerability-disclosure/)
+- [Factorial Authentication](https://apis.io/security/factorial-hr/factorial-hr-authentication/)
+- [Factorial Domain Security](https://apis.io/security/factorial-hr/factorial-hr-domain-security/)
+- [Factorial Trust Center](https://apis.io/security/factorial-hr/factorial-hr-trust-center/)
+- [Factorial Vulnerability Disclosure](https://apis.io/security/factorial-hr/factorial-hr-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Factorial Hr Scopes](https://apis.io/scopes/factorial-hr/factorial-hr-scopes/)
+- [Factorial Scopes](https://apis.io/scopes/factorial-hr/factorial-hr-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
+- [Factorial Plans Pricing](https://apis.io/plans/factorial-hr/factorial-hr-plans-pricing/)
+- [Factorial Price Estimates](https://apis.io/plans/factorial-hr/factorial-hr-price-estimates/)
 - [Factorial Plans Pricing](https://apis.io/plans/factorial-hr/factorial-plans-pricing/)
 
 #### Rate limits (1)
@@ -200,25 +221,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://apidoc.factorialhr.com/docs/contact-page)
 - [Changelog](https://apidoc.factorialhr.com/changelog)
 - [Blog](https://factorialhr.com/blog)
-- [Terms of service](https://factorialhr.com/terms-and-conditions)
-- [Privacy policy](https://factorialhr.com/privacy-policy)
+- [Security](https://factorial.com/security)
+- [Compliance](https://trust.factorial.co/)
+- [Terms of service](https://factorial.com/terms-of-use)
+- [Privacy policy](https://factorial.com/privacy)
 - [GitHub](https://github.com/factorialco)
 - [Status](https://factorial.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 48.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 54.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 60.0 |
-| Contract quality | 62.8 |
+| Discoverability | 66.7 |
+| Contract quality | 65.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 40.8 |
-| Developer ergonomics | 47.6 |
-| Access clarity | 32.9 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 66.7 |
+| Access clarity | 31.9 |
 
-**Agent readiness 48.5** — agent-ready (gated down from agent-native)
+**Agent readiness 44.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -231,7 +254,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -243,6 +266,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 37.3** — Employment & Payroll
 
